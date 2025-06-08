@@ -4,15 +4,15 @@
 
 - **[Configuration](Database)**
   - [Database](Database)
-  - [Data Sources](Data-Sources)
+  - [Data Sources](MySQL)
     - [MySQ](MySQL)
     - [PostgreSQL](PostgreSQL) _(coming soon)_
   - [Storage (Drives)](Storage-Drives)
     - [Local Storage](Local-Storage)
     - [Google Drive](Google-Drive-Setup)
     - [S3](S3-Storage) _(coming soon)_
-  - [Notifiers](Notifiers)
-    - [Emai](Email-Notifier)
+  - [Notifiers](Email-Notifier)
+    - [Email](Email-Notifier)
   - [Webhooks](Webhooks)
   - [Retention](Retention)
   - [HTTP Server](HTTP-Server-Config)
