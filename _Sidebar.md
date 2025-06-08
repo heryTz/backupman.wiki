@@ -1,15 +1,8 @@
-- **🏠 Home**
-  - [Overview](Home)
-  - [Features](Features)
-  - [Architecture](Architecture)
+- **[🏠 Home](Home)**
 
-- **🚀 Getting Started**
-  - [Installation](Installation)
-  - [Minimal Configuration](Minimal-Configuration)
-  - [First Backup](First-Backup)
-  - [Troubleshooting Setup](Troubleshooting-Setup)
+- **[🚀 Quick Start](Quick-Start)**
 
-- **⚙️ Configuration**
+- **[⚙️ Configuration](Database)**
   - [YAML Structure](YAML-Structure)
   - [Data Sources](Data-Sources)
     - [MySQL Setup](MySQL-Setup)
