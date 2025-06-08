@@ -1,8 +1,8 @@
-- **[🏠 Home](Home)**
+- **[Home](Home)**
 
-- **[🚀 Quick Start](Quick-Start)**
+- **[Quick Start](Quick-Start)**
 
-- **[⚙️ Configuration](Database)**
+- **[Configuration](Database)**
   - [Database](Database)
   - [Data Sources](Data-Sources)
     - [MySQL Setup](MySQL-Setup)
@@ -17,17 +17,16 @@
   - [Retention](Retention)
   - [HTTP Server](HTTP-Server-Config)
 
-- **[💻 CLI Commands](CLI-serve)**
+- **[CLI Commands](CLI-serve)**
   - [`serve`](CLI-serve)
   - [`run`](CLI-run)
   - [`retry`](CLI-retry)
   - [`health`](CLI-health)
 
-- **[🌐 HTTP Server](HTTP-Endpoints)**
+- **[HTTP Server](HTTP-Endpoints)**
   - [Endpoints](HTTP-Endpoints)
   - [Authentication](HTTP-Authentication)
-  - [Manual Triggers](Manual-Triggers)
 
-- **[🔧 Deployment](Docker-Deployment)**
+- **[Deployment](Docker-Deployment)**
   - [Manual](Manual-Deployment)
   - [Docker](Docker-Deployment)
