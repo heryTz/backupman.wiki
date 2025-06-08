@@ -27,6 +27,10 @@
   - [Endpoints](HTTP-Endpoints)
   - [Authentication](HTTP-Authentication)
 
+- **[Planification](Planification)**
+
+- **[Webhook](Webhook)**
+
 - **[Deployment](Docker-Deployment)**
   - [Manual](Manual-Deployment)
   - [Docker](Docker-Deployment)
