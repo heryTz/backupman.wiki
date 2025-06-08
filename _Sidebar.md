@@ -3,7 +3,7 @@
 - **[🚀 Quick Start](Quick-Start)**
 
 - **[⚙️ Configuration](Database)**
-  - [YAML Structure](YAML-Structure)
+  - [Database](Database)
   - [Data Sources](Data-Sources)
     - [MySQL Setup](MySQL-Setup)
     - [PostgreSQL](PostgreSQL) _(coming soon)_
@@ -14,34 +14,20 @@
   - [Notifiers](Notifiers)
     - [Email Setup](Email-Notifier)
   - [Webhooks](Webhooks)
-  - [Retention Policies](Retention-Policies)
+  - [Retention](Retention)
   - [HTTP Server](HTTP-Server-Config)
 
-- **💻 CLI Commands**
-  - [Command Reference](CLI-Commands)
-    - [`serve`](CLI-serve)
-    - [`run`](CLI-run)
-    - [`retry`](CLI-retry)
-    - [`health`](CLI-health)
-    - [`version`](CLI-version)
+- **[💻 CLI Commands](CLI-serve)**
+  - [`serve`](CLI-serve)
+  - [`run`](CLI-run)
+  - [`retry`](CLI-retry)
+  - [`health`](CLI-health)
 
-- **🌐 HTTP Server**
+- **[🌐 HTTP Server](HTTP-Endpoints)**
   - [Endpoints](HTTP-Endpoints)
   - [Authentication](HTTP-Authentication)
   - [Manual Triggers](Manual-Triggers)
 
-- **🔧 Deployment**
-  - [Systemd Service](Systemd-Deployment)
+- **[🔧 Deployment](Docker-Deployment)**
+  - [Manual](Manual-Deployment)
   - [Docker](Docker-Deployment)
-  - [Backup Strategies](Backup-Strategies)
-
-- **❓ FAQ & Troubleshooting**
-  - [Common Issues](Common-Issues)
-  - [Google Drive Errors](Google-Drive-Errors)
-  - [MySQL Permission Issues](MySQL-Permissions)
-  - [Email Testing](Email-Testing)
-
-- **📚 Appendix**
-  - [Full Config Examples](Full-Config-Examples)
-  - [Webhook Payloads](Webhook-Payloads)
-  - [Glossary](Glossary)
